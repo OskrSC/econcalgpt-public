@@ -1,0 +1,1 @@
+"""Declarative catalog adapters."""

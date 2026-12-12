@@ -1,0 +1,5 @@
+[
+ {"symbol":"EURUSD.demo","currency":"USD","venue":"synthetic","mode":"fixture","bid":"1.0999","ask":"1.1001","quoted_at":"2026-01-09T13:29:59Z","observed":"2026-01-09T13:29:59Z"},
+ {"symbol":"EURUSD.demo","currency":"USD","venue":"synthetic","mode":"fixture","bid":"1.1021","ask":"1.1023","quoted_at":"2026-01-09T13:35:00Z","observed":"2026-01-09T13:35:01Z"},
+ {"symbol":"AAPL","currency":"USD","exchange":"NASDAQ","close":"200.50","timestamp":1767891600,"observed":"2026-01-09T13:35:01Z"}
+]

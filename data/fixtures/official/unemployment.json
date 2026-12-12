@@ -1,0 +1,17 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "Results": {
+    "series": [
+      {
+        "seriesID": "LNS14000000",
+        "data": [
+          {
+            "year": "2025",
+            "period": "M12",
+            "value": "4.2"
+          }
+        ]
+      }
+    ]
+  }
+}

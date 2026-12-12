@@ -1,0 +1,82 @@
+[
+  {
+    "code": "US",
+    "name": "Estados Unidos",
+    "currency": "USD"
+  },
+  {
+    "code": "CA",
+    "name": "Canadá",
+    "currency": "CAD"
+  },
+  {
+    "code": "MX",
+    "name": "México",
+    "currency": "MXN"
+  },
+  {
+    "code": "GB",
+    "name": "Reino Unido",
+    "currency": "GBP"
+  },
+  {
+    "code": "JP",
+    "name": "Japón",
+    "currency": "JPY"
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "currency": "CNY"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "currency": "AUD"
+  },
+  {
+    "code": "NZ",
+    "name": "Nueva Zelanda",
+    "currency": "NZD"
+  },
+  {
+    "code": "CH",
+    "name": "Suiza",
+    "currency": "CHF"
+  },
+  {
+    "code": "DE",
+    "name": "Alemania",
+    "currency": "EUR"
+  },
+  {
+    "code": "FR",
+    "name": "Francia",
+    "currency": "EUR"
+  },
+  {
+    "code": "IT",
+    "name": "Italia",
+    "currency": "EUR"
+  },
+  {
+    "code": "ES",
+    "name": "España",
+    "currency": "EUR"
+  },
+  {
+    "code": "BR",
+    "name": "Brasil",
+    "currency": "BRL"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "currency": "INR"
+  },
+  {
+    "code": "EU",
+    "name": "Zona euro",
+    "currency": "EUR"
+  }
+]

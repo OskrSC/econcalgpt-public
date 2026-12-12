@@ -1,0 +1,22 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "Results": {
+    "series": [
+      {
+        "seriesID": "CES0000000001",
+        "data": [
+          {
+            "year": "2025",
+            "period": "M11",
+            "value": "159000"
+          },
+          {
+            "year": "2025",
+            "period": "M12",
+            "value": "159225"
+          }
+        ]
+      }
+    ]
+  }
+}

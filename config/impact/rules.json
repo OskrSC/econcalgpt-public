@@ -1,0 +1,2429 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_MOM",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CPI_YOY",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_MOM",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_CPI_YOY",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_PCE_MOM",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_CORE_PCE_MOM",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina la revisión de expectativas de tasas, el canal de descuento y los diferenciales de rendimiento pueden transmitir la sorpresa; otras fuerzas pueden invertir el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_UPPER",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "DXY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "USDJPY",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "USDCHF",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "USDCAD",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "US10Y",
+      "regime": "inflation_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "EURUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "GBPUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "AUDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "NZDUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "XAUUSD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "TLT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "IEF",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "SPX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "NDX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "DJI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "RUT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "SPY",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "QQQ",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "DIA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "IWM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "XLK",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "AAPL",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "MSFT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "NVDA",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_FED_LOWER",
+      "symbol": "AMD",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si la sorpresa modifica la trayectoria esperada de tasas, pueden cambiar los diferenciales y las valoraciones; la comunicación de la Fed puede contrarrestar el efecto."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_NFP",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_ADV",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_SECOND",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_GDP_THIRD",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_RETAIL",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_MFG",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "US10Y",
+      "regime": "growth_dominant",
+      "above": "bullish",
+      "below": "bearish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "TLT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_ISM_SERV",
+      "symbol": "IEF",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de crecimiento y beneficios, una sorpresa de actividad puede favorecer activos de riesgo; el canal monetario puede compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "SPX",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "NDX",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "SPY",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "QQQ",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "RUT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "IWM",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "XLI",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_UNEMPLOYMENT",
+      "symbol": "XLY",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el canal de actividad, mayor desempleo puede deteriorar expectativas de demanda y beneficios; una respuesta monetaria podría compensarlo."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "WTI",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "BRENT",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "USO",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XLE",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XOM",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "CVX",
+      "regime": "unknown",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "WTI",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "BRENT",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "USO",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XLE",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XOM",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "CVX",
+      "regime": "inflation_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "WTI",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "BRENT",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "USO",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XLE",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "XOM",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    },
+    {
+      "code": "US_CRUDE_STOCK",
+      "symbol": "CVX",
+      "regime": "growth_dominant",
+      "above": "bearish",
+      "below": "bullish",
+      "mechanism_es": "Si domina el balance de oferta y demanda de crudo, inventarios por encima del consenso pueden presionar precios a la baja; producción, importaciones y demanda pueden alterar el resultado."
+    }
+  ]
+}

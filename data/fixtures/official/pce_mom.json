@@ -1,0 +1,24 @@
+{
+  "BEAAPI": {
+    "Results": {
+      "Data": [
+        {
+          "LineNumber": "1",
+          "TableName": "T20804",
+          "UNIT_MULT": "0",
+          "CL_UNIT": "Index Numbers",
+          "TimePeriod": "2025M11",
+          "DataValue": "120"
+        },
+        {
+          "LineNumber": "1",
+          "TableName": "T20804",
+          "UNIT_MULT": "0",
+          "CL_UNIT": "Index Numbers",
+          "TimePeriod": "2025M12",
+          "DataValue": "120.36"
+        }
+      ]
+    }
+  }
+}

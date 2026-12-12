@@ -1,0 +1,17 @@
+{
+  "units": "lin",
+  "observations": [
+    {
+      "date": "2025-11-01",
+      "value": "159000",
+      "realtime_start": "2026-01-12",
+      "realtime_end": "2026-01-12"
+    },
+    {
+      "date": "2025-12-01",
+      "value": "159225",
+      "realtime_start": "2026-01-12",
+      "realtime_end": "2026-01-12"
+    }
+  ]
+}
