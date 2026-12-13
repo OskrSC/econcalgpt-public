@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mt5_calendar",
+    "name": "MetaTrader 5 calendario",
+    "kind": "calendar",
+    "enabled": false
+  },
+  {
+    "id": "mt5_market",
+    "name": "MetaTrader 5 precios",
+    "kind": "market",
+    "enabled": false
+  },
+  {
+    "id": "forex_factory",
+    "name": "Forex Factory",
+    "kind": "calendar",
+    "enabled": false
+  },
+  {
+    "id": "showmytrades",
+    "name": "ShowMyTrades",
+    "kind": "calendar",
+    "enabled": false
+  },
+  {
+    "id": "bls",
+    "name": "BLS",
+    "kind": "official",
+    "enabled": false
+  },
+  {
+    "id": "bea",
+    "name": "BEA",
+    "kind": "official",
+    "enabled": false
+  },
+  {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "kind": "official",
+    "enabled": false
+  },
+  {
+    "id": "eia",
+    "name": "EIA",
+    "kind": "official",
+    "enabled": false
+  },
+  {
+    "id": "fred",
+    "name": "FRED",
+    "kind": "official",
+    "enabled": false
+  },
+  {
+    "id": "finnhub",
+    "name": "Finnhub",
+    "kind": "news",
+    "enabled": false
+  },
+  {
+    "id": "marketaux",
+    "name": "Marketaux",
+    "kind": "news",
+    "enabled": false
+  },
+  {
+    "id": "gdelt",
+    "name": "GDELT",
+    "kind": "news",
+    "enabled": false
+  },
+  {
+    "id": "rss",
+    "name": "RSS",
+    "kind": "news",
+    "enabled": false
+  },
+  {
+    "id": "twelve_data",
+    "name": "Twelve Data",
+    "kind": "market",
+    "enabled": false
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "kind": "notification",
+    "enabled": false
+  },
+  {
+    "id": "demo",
+    "name": "Datos sintéticos",
+    "kind": "calendar",
+    "enabled": false
+  }
+]

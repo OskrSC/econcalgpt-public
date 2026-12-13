@@ -1,0 +1,644 @@
+[
+  {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "asset_class": "index",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NDX",
+    "name": "Nasdaq 100",
+    "asset_class": "index",
+    "currency": "USD"
+  },
+  {
+    "symbol": "DJI",
+    "name": "Dow Jones",
+    "asset_class": "index",
+    "currency": "USD"
+  },
+  {
+    "symbol": "RUT",
+    "name": "Russell 2000",
+    "asset_class": "index",
+    "currency": "USD"
+  },
+  {
+    "symbol": "DXY",
+    "name": "Índice dólar",
+    "asset_class": "index",
+    "currency": "USD"
+  },
+  {
+    "symbol": "SPY",
+    "name": "SPY ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "QQQ",
+    "name": "QQQ ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "DIA",
+    "name": "DIA ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "IWM",
+    "name": "IWM ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "VTI",
+    "name": "VTI ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "VOO",
+    "name": "VOO ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLF",
+    "name": "XLF ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLK",
+    "name": "XLK ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLE",
+    "name": "XLE ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLI",
+    "name": "XLI ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLY",
+    "name": "XLY ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLP",
+    "name": "XLP ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLV",
+    "name": "XLV ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLU",
+    "name": "XLU ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLB",
+    "name": "XLB ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLRE",
+    "name": "XLRE ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XLC",
+    "name": "XLC ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GLD",
+    "name": "GLD ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "SLV",
+    "name": "SLV ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "USO",
+    "name": "USO ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "UNG",
+    "name": "UNG ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "TLT",
+    "name": "TLT ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "IEF",
+    "name": "IEF ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "SHY",
+    "name": "SHY ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "HYG",
+    "name": "HYG ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "LQD",
+    "name": "LQD ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "EEM",
+    "name": "EEM ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "EFA",
+    "name": "EFA ETF",
+    "asset_class": "etf",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AAPL",
+    "name": "AAPL",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MSFT",
+    "name": "MSFT",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NVDA",
+    "name": "NVDA",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AMZN",
+    "name": "AMZN",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "GOOGL",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GOOG",
+    "name": "GOOG",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "META",
+    "name": "META",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "TSLA",
+    "name": "TSLA",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AVGO",
+    "name": "AVGO",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AMD",
+    "name": "AMD",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "INTC",
+    "name": "INTC",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "IBM",
+    "name": "IBM",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "ORCL",
+    "name": "ORCL",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "CRM",
+    "name": "CRM",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "ADBE",
+    "name": "ADBE",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NFLX",
+    "name": "NFLX",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "JPM",
+    "name": "JPM",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "BAC",
+    "name": "BAC",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "WFC",
+    "name": "WFC",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GS",
+    "name": "GS",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MS",
+    "name": "MS",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "C",
+    "name": "C",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "V",
+    "name": "V",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MA",
+    "name": "MA",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "WMT",
+    "name": "WMT",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "COST",
+    "name": "COST",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "TGT",
+    "name": "TGT",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "HD",
+    "name": "HD",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "LOW",
+    "name": "LOW",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XOM",
+    "name": "XOM",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "CVX",
+    "name": "CVX",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "COP",
+    "name": "COP",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "OXY",
+    "name": "OXY",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "SLB",
+    "name": "SLB",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "PFE",
+    "name": "PFE",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "JNJ",
+    "name": "JNJ",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "UNH",
+    "name": "UNH",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "ABBV",
+    "name": "ABBV",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MRK",
+    "name": "MRK",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "CAT",
+    "name": "CAT",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "BA",
+    "name": "BA",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GE",
+    "name": "GE",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "HON",
+    "name": "HON",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "UPS",
+    "name": "UPS",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "F",
+    "name": "F",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GM",
+    "name": "GM",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "KO",
+    "name": "KO",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "PEP",
+    "name": "PEP",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MCD",
+    "name": "MCD",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "DIS",
+    "name": "DIS",
+    "asset_class": "equity",
+    "currency": "USD"
+  },
+  {
+    "symbol": "EURUSD",
+    "name": "EUR/USD",
+    "asset_class": "forex",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GBPUSD",
+    "name": "GBP/USD",
+    "asset_class": "forex",
+    "currency": "USD"
+  },
+  {
+    "symbol": "USDJPY",
+    "name": "USD/JPY",
+    "asset_class": "forex",
+    "currency": "JPY"
+  },
+  {
+    "symbol": "USDCHF",
+    "name": "USD/CHF",
+    "asset_class": "forex",
+    "currency": "CHF"
+  },
+  {
+    "symbol": "USDCAD",
+    "name": "USD/CAD",
+    "asset_class": "forex",
+    "currency": "CAD"
+  },
+  {
+    "symbol": "AUDUSD",
+    "name": "AUD/USD",
+    "asset_class": "forex",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NZDUSD",
+    "name": "NZD/USD",
+    "asset_class": "forex",
+    "currency": "USD"
+  },
+  {
+    "symbol": "USDMXN",
+    "name": "USD/MXN",
+    "asset_class": "forex",
+    "currency": "MXN"
+  },
+  {
+    "symbol": "USDCNH",
+    "name": "USD/CNH",
+    "asset_class": "forex",
+    "currency": "CNY"
+  },
+  {
+    "symbol": "EURGBP",
+    "name": "EUR/GBP",
+    "asset_class": "forex",
+    "currency": "GBP"
+  },
+  {
+    "symbol": "EURJPY",
+    "name": "EUR/JPY",
+    "asset_class": "forex",
+    "currency": "JPY"
+  },
+  {
+    "symbol": "GBPJPY",
+    "name": "GBP/JPY",
+    "asset_class": "forex",
+    "currency": "JPY"
+  },
+  {
+    "symbol": "AUDJPY",
+    "name": "AUD/JPY",
+    "asset_class": "forex",
+    "currency": "JPY"
+  },
+  {
+    "symbol": "EURCHF",
+    "name": "EUR/CHF",
+    "asset_class": "forex",
+    "currency": "CHF"
+  },
+  {
+    "symbol": "GBPCHF",
+    "name": "GBP/CHF",
+    "asset_class": "forex",
+    "currency": "CHF"
+  },
+  {
+    "symbol": "EURCAD",
+    "name": "EUR/CAD",
+    "asset_class": "forex",
+    "currency": "CAD"
+  },
+  {
+    "symbol": "AUDNZD",
+    "name": "AUD/NZD",
+    "asset_class": "forex",
+    "currency": "NZD"
+  },
+  {
+    "symbol": "XAUUSD",
+    "name": "Oro spot",
+    "asset_class": "metal",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XAGUSD",
+    "name": "Plata spot",
+    "asset_class": "metal",
+    "currency": "USD"
+  },
+  {
+    "symbol": "WTI",
+    "name": "Crudo WTI referencia",
+    "asset_class": "energy",
+    "currency": "USD"
+  },
+  {
+    "symbol": "BRENT",
+    "name": "Crudo Brent referencia",
+    "asset_class": "energy",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NATGAS",
+    "name": "Gas natural referencia",
+    "asset_class": "energy",
+    "currency": "USD"
+  },
+  {
+    "symbol": "VIX",
+    "name": "Índice volatilidad",
+    "asset_class": "volatility",
+    "currency": "USD"
+  },
+  {
+    "symbol": "US10Y",
+    "name": "Rendimiento Treasury 10 años",
+    "asset_class": "yield",
+    "currency": "USD"
+  }
+]

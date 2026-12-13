@@ -1,0 +1,4 @@
+[
+  {"provider":"mt5_market","external":"EURUSD.demo","symbol":"EURUSD","currency":"USD","venue":"synthetic","kind":"tick_mid","mode":"fixture","approved":true},
+  {"provider":"twelve_data","external":"AAPL","symbol":"AAPL","currency":"USD","venue":"NASDAQ","kind":"daily_close","mode":"fixture","approved":true}
+]

@@ -1,0 +1,1 @@
+[{"provider":"showmytrades","currency":"USD","title":"Nonfarm Payrolls","target":"US_NFP","approved":true},{"provider":"showmytrades","currency":"USD","title":"CPI m/m","target":"US_CPI_MOM","approved":true},{"provider":"forex_factory","currency":"USD","title":"Non-Farm Employment Change","target":"US_NFP","approved":true}]

@@ -1,0 +1,537 @@
+[
+  {
+    "provider": "demo",
+    "alias": "SPX",
+    "target": "SPX"
+  },
+  {
+    "provider": "demo",
+    "alias": "NDX",
+    "target": "NDX"
+  },
+  {
+    "provider": "demo",
+    "alias": "DJI",
+    "target": "DJI"
+  },
+  {
+    "provider": "demo",
+    "alias": "RUT",
+    "target": "RUT"
+  },
+  {
+    "provider": "demo",
+    "alias": "DXY",
+    "target": "DXY"
+  },
+  {
+    "provider": "demo",
+    "alias": "SPY",
+    "target": "SPY"
+  },
+  {
+    "provider": "demo",
+    "alias": "QQQ",
+    "target": "QQQ"
+  },
+  {
+    "provider": "demo",
+    "alias": "DIA",
+    "target": "DIA"
+  },
+  {
+    "provider": "demo",
+    "alias": "IWM",
+    "target": "IWM"
+  },
+  {
+    "provider": "demo",
+    "alias": "VTI",
+    "target": "VTI"
+  },
+  {
+    "provider": "demo",
+    "alias": "VOO",
+    "target": "VOO"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLF",
+    "target": "XLF"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLK",
+    "target": "XLK"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLE",
+    "target": "XLE"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLI",
+    "target": "XLI"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLY",
+    "target": "XLY"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLP",
+    "target": "XLP"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLV",
+    "target": "XLV"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLU",
+    "target": "XLU"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLB",
+    "target": "XLB"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLRE",
+    "target": "XLRE"
+  },
+  {
+    "provider": "demo",
+    "alias": "XLC",
+    "target": "XLC"
+  },
+  {
+    "provider": "demo",
+    "alias": "GLD",
+    "target": "GLD"
+  },
+  {
+    "provider": "demo",
+    "alias": "SLV",
+    "target": "SLV"
+  },
+  {
+    "provider": "demo",
+    "alias": "USO",
+    "target": "USO"
+  },
+  {
+    "provider": "demo",
+    "alias": "UNG",
+    "target": "UNG"
+  },
+  {
+    "provider": "demo",
+    "alias": "TLT",
+    "target": "TLT"
+  },
+  {
+    "provider": "demo",
+    "alias": "IEF",
+    "target": "IEF"
+  },
+  {
+    "provider": "demo",
+    "alias": "SHY",
+    "target": "SHY"
+  },
+  {
+    "provider": "demo",
+    "alias": "HYG",
+    "target": "HYG"
+  },
+  {
+    "provider": "demo",
+    "alias": "LQD",
+    "target": "LQD"
+  },
+  {
+    "provider": "demo",
+    "alias": "EEM",
+    "target": "EEM"
+  },
+  {
+    "provider": "demo",
+    "alias": "EFA",
+    "target": "EFA"
+  },
+  {
+    "provider": "demo",
+    "alias": "AAPL",
+    "target": "AAPL"
+  },
+  {
+    "provider": "demo",
+    "alias": "MSFT",
+    "target": "MSFT"
+  },
+  {
+    "provider": "demo",
+    "alias": "NVDA",
+    "target": "NVDA"
+  },
+  {
+    "provider": "demo",
+    "alias": "AMZN",
+    "target": "AMZN"
+  },
+  {
+    "provider": "demo",
+    "alias": "GOOGL",
+    "target": "GOOGL"
+  },
+  {
+    "provider": "demo",
+    "alias": "GOOG",
+    "target": "GOOG"
+  },
+  {
+    "provider": "demo",
+    "alias": "META",
+    "target": "META"
+  },
+  {
+    "provider": "demo",
+    "alias": "TSLA",
+    "target": "TSLA"
+  },
+  {
+    "provider": "demo",
+    "alias": "AVGO",
+    "target": "AVGO"
+  },
+  {
+    "provider": "demo",
+    "alias": "AMD",
+    "target": "AMD"
+  },
+  {
+    "provider": "demo",
+    "alias": "INTC",
+    "target": "INTC"
+  },
+  {
+    "provider": "demo",
+    "alias": "IBM",
+    "target": "IBM"
+  },
+  {
+    "provider": "demo",
+    "alias": "ORCL",
+    "target": "ORCL"
+  },
+  {
+    "provider": "demo",
+    "alias": "CRM",
+    "target": "CRM"
+  },
+  {
+    "provider": "demo",
+    "alias": "ADBE",
+    "target": "ADBE"
+  },
+  {
+    "provider": "demo",
+    "alias": "NFLX",
+    "target": "NFLX"
+  },
+  {
+    "provider": "demo",
+    "alias": "JPM",
+    "target": "JPM"
+  },
+  {
+    "provider": "demo",
+    "alias": "BAC",
+    "target": "BAC"
+  },
+  {
+    "provider": "demo",
+    "alias": "WFC",
+    "target": "WFC"
+  },
+  {
+    "provider": "demo",
+    "alias": "GS",
+    "target": "GS"
+  },
+  {
+    "provider": "demo",
+    "alias": "MS",
+    "target": "MS"
+  },
+  {
+    "provider": "demo",
+    "alias": "C",
+    "target": "C"
+  },
+  {
+    "provider": "demo",
+    "alias": "V",
+    "target": "V"
+  },
+  {
+    "provider": "demo",
+    "alias": "MA",
+    "target": "MA"
+  },
+  {
+    "provider": "demo",
+    "alias": "WMT",
+    "target": "WMT"
+  },
+  {
+    "provider": "demo",
+    "alias": "COST",
+    "target": "COST"
+  },
+  {
+    "provider": "demo",
+    "alias": "TGT",
+    "target": "TGT"
+  },
+  {
+    "provider": "demo",
+    "alias": "HD",
+    "target": "HD"
+  },
+  {
+    "provider": "demo",
+    "alias": "LOW",
+    "target": "LOW"
+  },
+  {
+    "provider": "demo",
+    "alias": "XOM",
+    "target": "XOM"
+  },
+  {
+    "provider": "demo",
+    "alias": "CVX",
+    "target": "CVX"
+  },
+  {
+    "provider": "demo",
+    "alias": "COP",
+    "target": "COP"
+  },
+  {
+    "provider": "demo",
+    "alias": "OXY",
+    "target": "OXY"
+  },
+  {
+    "provider": "demo",
+    "alias": "SLB",
+    "target": "SLB"
+  },
+  {
+    "provider": "demo",
+    "alias": "PFE",
+    "target": "PFE"
+  },
+  {
+    "provider": "demo",
+    "alias": "JNJ",
+    "target": "JNJ"
+  },
+  {
+    "provider": "demo",
+    "alias": "UNH",
+    "target": "UNH"
+  },
+  {
+    "provider": "demo",
+    "alias": "ABBV",
+    "target": "ABBV"
+  },
+  {
+    "provider": "demo",
+    "alias": "MRK",
+    "target": "MRK"
+  },
+  {
+    "provider": "demo",
+    "alias": "CAT",
+    "target": "CAT"
+  },
+  {
+    "provider": "demo",
+    "alias": "BA",
+    "target": "BA"
+  },
+  {
+    "provider": "demo",
+    "alias": "GE",
+    "target": "GE"
+  },
+  {
+    "provider": "demo",
+    "alias": "HON",
+    "target": "HON"
+  },
+  {
+    "provider": "demo",
+    "alias": "UPS",
+    "target": "UPS"
+  },
+  {
+    "provider": "demo",
+    "alias": "F",
+    "target": "F"
+  },
+  {
+    "provider": "demo",
+    "alias": "GM",
+    "target": "GM"
+  },
+  {
+    "provider": "demo",
+    "alias": "KO",
+    "target": "KO"
+  },
+  {
+    "provider": "demo",
+    "alias": "PEP",
+    "target": "PEP"
+  },
+  {
+    "provider": "demo",
+    "alias": "MCD",
+    "target": "MCD"
+  },
+  {
+    "provider": "demo",
+    "alias": "DIS",
+    "target": "DIS"
+  },
+  {
+    "provider": "demo",
+    "alias": "EURUSD",
+    "target": "EURUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "GBPUSD",
+    "target": "GBPUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "USDJPY",
+    "target": "USDJPY"
+  },
+  {
+    "provider": "demo",
+    "alias": "USDCHF",
+    "target": "USDCHF"
+  },
+  {
+    "provider": "demo",
+    "alias": "USDCAD",
+    "target": "USDCAD"
+  },
+  {
+    "provider": "demo",
+    "alias": "AUDUSD",
+    "target": "AUDUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "NZDUSD",
+    "target": "NZDUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "USDMXN",
+    "target": "USDMXN"
+  },
+  {
+    "provider": "demo",
+    "alias": "USDCNH",
+    "target": "USDCNH"
+  },
+  {
+    "provider": "demo",
+    "alias": "EURGBP",
+    "target": "EURGBP"
+  },
+  {
+    "provider": "demo",
+    "alias": "EURJPY",
+    "target": "EURJPY"
+  },
+  {
+    "provider": "demo",
+    "alias": "GBPJPY",
+    "target": "GBPJPY"
+  },
+  {
+    "provider": "demo",
+    "alias": "AUDJPY",
+    "target": "AUDJPY"
+  },
+  {
+    "provider": "demo",
+    "alias": "EURCHF",
+    "target": "EURCHF"
+  },
+  {
+    "provider": "demo",
+    "alias": "GBPCHF",
+    "target": "GBPCHF"
+  },
+  {
+    "provider": "demo",
+    "alias": "EURCAD",
+    "target": "EURCAD"
+  },
+  {
+    "provider": "demo",
+    "alias": "AUDNZD",
+    "target": "AUDNZD"
+  },
+  {
+    "provider": "demo",
+    "alias": "XAUUSD",
+    "target": "XAUUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "XAGUSD",
+    "target": "XAGUSD"
+  },
+  {
+    "provider": "demo",
+    "alias": "WTI",
+    "target": "WTI"
+  },
+  {
+    "provider": "demo",
+    "alias": "BRENT",
+    "target": "BRENT"
+  },
+  {
+    "provider": "demo",
+    "alias": "NATGAS",
+    "target": "NATGAS"
+  },
+  {
+    "provider": "demo",
+    "alias": "VIX",
+    "target": "VIX"
+  },
+  {
+    "provider": "demo",
+    "alias": "US10Y",
+    "target": "US10Y"
+  }
+]

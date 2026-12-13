@@ -1,0 +1,1802 @@
+[
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CPI_MOM",
+    "target": "US_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "CPI m/m",
+    "target": "US_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "IPC mensual — Estados Unidos",
+    "target": "US_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CPI_YOY",
+    "target": "US_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "CPI y/y",
+    "target": "US_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "IPC anual — Estados Unidos",
+    "target": "US_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_CPI_MOM",
+    "target": "US_CORE_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core CPI m/m",
+    "target": "US_CORE_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "IPC subyacente mensual — Estados Unidos",
+    "target": "US_CORE_CPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_CPI_YOY",
+    "target": "US_CORE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core CPI y/y",
+    "target": "US_CORE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "IPC subyacente anual — Estados Unidos",
+    "target": "US_CORE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PPI_MOM",
+    "target": "US_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PPI m/m",
+    "target": "US_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios productor mensual — Estados Unidos",
+    "target": "US_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PPI_YOY",
+    "target": "US_PPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PPI y/y",
+    "target": "US_PPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios productor anual — Estados Unidos",
+    "target": "US_PPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_PPI_MOM",
+    "target": "US_CORE_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core PPI m/m",
+    "target": "US_CORE_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios productor subyacente mensual — Estados Unidos",
+    "target": "US_CORE_PPI_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PCE_MOM",
+    "target": "US_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PCE Price Index m/m",
+    "target": "US_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios PCE mensual — Estados Unidos",
+    "target": "US_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PCE_YOY",
+    "target": "US_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PCE Price Index y/y",
+    "target": "US_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios PCE anual — Estados Unidos",
+    "target": "US_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_PCE_MOM",
+    "target": "US_CORE_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core PCE Price Index m/m",
+    "target": "US_CORE_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PCE subyacente mensual — Estados Unidos",
+    "target": "US_CORE_PCE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_PCE_YOY",
+    "target": "US_CORE_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core PCE Price Index y/y",
+    "target": "US_CORE_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PCE subyacente anual — Estados Unidos",
+    "target": "US_CORE_PCE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_NFP",
+    "target": "US_NFP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Non-Farm Employment Change",
+    "target": "US_NFP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Nóminas no agrícolas — Estados Unidos",
+    "target": "US_NFP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_UNEMPLOYMENT",
+    "target": "US_UNEMPLOYMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Unemployment Rate",
+    "target": "US_UNEMPLOYMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Tasa de desempleo — Estados Unidos",
+    "target": "US_UNEMPLOYMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_ADP",
+    "target": "US_ADP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "ADP Non-Farm Employment Change",
+    "target": "US_ADP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Empleo privado ADP — Estados Unidos",
+    "target": "US_ADP"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_AHE_MOM",
+    "target": "US_AHE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Average Hourly Earnings m/m",
+    "target": "US_AHE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Salarios por hora mensual — Estados Unidos",
+    "target": "US_AHE_MOM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_AHE_YOY",
+    "target": "US_AHE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Average Hourly Earnings y/y",
+    "target": "US_AHE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Salarios por hora anual — Estados Unidos",
+    "target": "US_AHE_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CLAIMS",
+    "target": "US_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Unemployment Claims",
+    "target": "US_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Solicitudes iniciales de desempleo — Estados Unidos",
+    "target": "US_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CONT_CLAIMS",
+    "target": "US_CONT_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Continuing Claims",
+    "target": "US_CONT_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Solicitudes continuas de desempleo — Estados Unidos",
+    "target": "US_CONT_CLAIMS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_JOLTS",
+    "target": "US_JOLTS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "JOLTS Job Openings",
+    "target": "US_JOLTS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Vacantes JOLTS — Estados Unidos",
+    "target": "US_JOLTS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PARTICIPATION",
+    "target": "US_PARTICIPATION"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Labor Force Participation Rate",
+    "target": "US_PARTICIPATION"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Participación laboral — Estados Unidos",
+    "target": "US_PARTICIPATION"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_ECI",
+    "target": "US_ECI"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Employment Cost Index q/q",
+    "target": "US_ECI"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Coste del empleo trimestral — Estados Unidos",
+    "target": "US_ECI"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FED_UPPER",
+    "target": "US_FED_UPPER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Fed Target Rate Upper Bound",
+    "target": "US_FED_UPPER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Límite superior tasa Fed — Estados Unidos",
+    "target": "US_FED_UPPER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FED_LOWER",
+    "target": "US_FED_LOWER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Fed Target Rate Lower Bound",
+    "target": "US_FED_LOWER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Límite inferior tasa Fed — Estados Unidos",
+    "target": "US_FED_LOWER"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FOMC_STATEMENT",
+    "target": "US_FOMC_STATEMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "FOMC Statement",
+    "target": "US_FOMC_STATEMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Comunicado FOMC — Estados Unidos",
+    "target": "US_FOMC_STATEMENT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FOMC_MINUTES",
+    "target": "US_FOMC_MINUTES"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "FOMC Meeting Minutes",
+    "target": "US_FOMC_MINUTES"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Minutas FOMC — Estados Unidos",
+    "target": "US_FOMC_MINUTES"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FOMC_PRESS",
+    "target": "US_FOMC_PRESS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "FOMC Press Conference",
+    "target": "US_FOMC_PRESS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Conferencia FOMC — Estados Unidos",
+    "target": "US_FOMC_PRESS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_GDP_ADV",
+    "target": "US_GDP_ADV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Advance GDP q/q",
+    "target": "US_GDP_ADV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PIB real avance anualizado — Estados Unidos",
+    "target": "US_GDP_ADV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_GDP_SECOND",
+    "target": "US_GDP_SECOND"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Prelim GDP q/q",
+    "target": "US_GDP_SECOND"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PIB real segunda estimación anualizada — Estados Unidos",
+    "target": "US_GDP_SECOND"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_GDP_THIRD",
+    "target": "US_GDP_THIRD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Final GDP q/q",
+    "target": "US_GDP_THIRD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PIB real tercera estimación anualizada — Estados Unidos",
+    "target": "US_GDP_THIRD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_ISM_MFG",
+    "target": "US_ISM_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "ISM Manufacturing PMI",
+    "target": "US_ISM_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "ISM manufactura — Estados Unidos",
+    "target": "US_ISM_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_ISM_SERV",
+    "target": "US_ISM_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "ISM Services PMI",
+    "target": "US_ISM_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "ISM servicios — Estados Unidos",
+    "target": "US_ISM_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_SP_MFG",
+    "target": "US_SP_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Final Manufacturing PMI",
+    "target": "US_SP_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PMI manufactura S&P final — Estados Unidos",
+    "target": "US_SP_MFG"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_SP_SERV",
+    "target": "US_SP_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Final Services PMI",
+    "target": "US_SP_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "PMI servicios S&P final — Estados Unidos",
+    "target": "US_SP_SERV"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_IND_PROD",
+    "target": "US_IND_PROD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Industrial Production m/m",
+    "target": "US_IND_PROD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Producción industrial mensual — Estados Unidos",
+    "target": "US_IND_PROD"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CAP_UTIL",
+    "target": "US_CAP_UTIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Capacity Utilization Rate",
+    "target": "US_CAP_UTIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Utilización capacidad — Estados Unidos",
+    "target": "US_CAP_UTIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_DURABLE",
+    "target": "US_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Durable Goods Orders m/m",
+    "target": "US_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Pedidos bienes duraderos mensual — Estados Unidos",
+    "target": "US_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_DURABLE",
+    "target": "US_CORE_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core Durable Goods Orders m/m",
+    "target": "US_CORE_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Bienes duraderos sin transporte — Estados Unidos",
+    "target": "US_CORE_DURABLE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_FACTORY",
+    "target": "US_FACTORY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Factory Orders m/m",
+    "target": "US_FACTORY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Pedidos fábricas mensual — Estados Unidos",
+    "target": "US_FACTORY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_RETAIL",
+    "target": "US_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Retail Sales m/m",
+    "target": "US_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ventas minoristas mensual — Estados Unidos",
+    "target": "US_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CORE_RETAIL",
+    "target": "US_CORE_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Core Retail Sales m/m",
+    "target": "US_CORE_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ventas minoristas sin autos — Estados Unidos",
+    "target": "US_CORE_RETAIL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_INCOME",
+    "target": "US_INCOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Personal Income m/m",
+    "target": "US_INCOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ingreso personal mensual — Estados Unidos",
+    "target": "US_INCOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_SPENDING",
+    "target": "US_SPENDING"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Personal Spending m/m",
+    "target": "US_SPENDING"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Gasto personal mensual — Estados Unidos",
+    "target": "US_SPENDING"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CB_CONF",
+    "target": "US_CB_CONF"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "CB Consumer Confidence",
+    "target": "US_CB_CONF"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Confianza consumidor Conference Board — Estados Unidos",
+    "target": "US_CB_CONF"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_UMICH_PRELIM",
+    "target": "US_UMICH_PRELIM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Prelim UoM Consumer Sentiment",
+    "target": "US_UMICH_PRELIM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Confianza Michigan preliminar — Estados Unidos",
+    "target": "US_UMICH_PRELIM"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_UMICH_FINAL",
+    "target": "US_UMICH_FINAL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Revised UoM Consumer Sentiment",
+    "target": "US_UMICH_FINAL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Confianza Michigan final — Estados Unidos",
+    "target": "US_UMICH_FINAL"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_HOUSING_START",
+    "target": "US_HOUSING_START"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Housing Starts",
+    "target": "US_HOUSING_START"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Inicios vivienda anualizados — Estados Unidos",
+    "target": "US_HOUSING_START"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PERMITS",
+    "target": "US_PERMITS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Building Permits",
+    "target": "US_PERMITS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Permisos construcción anualizados — Estados Unidos",
+    "target": "US_PERMITS"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_NEW_HOME",
+    "target": "US_NEW_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "New Home Sales",
+    "target": "US_NEW_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ventas vivienda nueva anualizadas — Estados Unidos",
+    "target": "US_NEW_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_EXIST_HOME",
+    "target": "US_EXIST_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Existing Home Sales",
+    "target": "US_EXIST_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ventas vivienda existente anualizadas — Estados Unidos",
+    "target": "US_EXIST_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PENDING_HOME",
+    "target": "US_PENDING_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Pending Home Sales m/m",
+    "target": "US_PENDING_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Ventas pendientes mensual — Estados Unidos",
+    "target": "US_PENDING_HOME"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_NAHB",
+    "target": "US_NAHB"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "NAHB Housing Market Index",
+    "target": "US_NAHB"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Índice mercado vivienda NAHB — Estados Unidos",
+    "target": "US_NAHB"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_TRADE",
+    "target": "US_TRADE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Trade Balance",
+    "target": "US_TRADE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Balanza comercial bienes y servicios — Estados Unidos",
+    "target": "US_TRADE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CURRENT_ACCOUNT",
+    "target": "US_CURRENT_ACCOUNT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Current Account",
+    "target": "US_CURRENT_ACCOUNT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Cuenta corriente — Estados Unidos",
+    "target": "US_CURRENT_ACCOUNT"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_IMPORT_PRICE",
+    "target": "US_IMPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Import Prices m/m",
+    "target": "US_IMPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios importación mensual — Estados Unidos",
+    "target": "US_IMPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_EXPORT_PRICE",
+    "target": "US_EXPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Export Prices m/m",
+    "target": "US_EXPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Precios exportación mensual — Estados Unidos",
+    "target": "US_EXPORT_PRICE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_CRUDE_STOCK",
+    "target": "US_CRUDE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Crude Oil Inventories",
+    "target": "US_CRUDE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Cambio inventarios crudo EIA — Estados Unidos",
+    "target": "US_CRUDE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_GASOLINE_STOCK",
+    "target": "US_GASOLINE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Gasoline Inventories",
+    "target": "US_GASOLINE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Cambio inventarios gasolina EIA — Estados Unidos",
+    "target": "US_GASOLINE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_DISTILLATE_STOCK",
+    "target": "US_DISTILLATE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Distillate Inventories",
+    "target": "US_DISTILLATE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Cambio inventarios destilados EIA — Estados Unidos",
+    "target": "US_DISTILLATE_STOCK"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_PHILLY",
+    "target": "US_PHILLY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Philly Fed Manufacturing Index",
+    "target": "US_PHILLY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Índice manufacturero Filadelfia — Estados Unidos",
+    "target": "US_PHILLY"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "US_EMPIRE",
+    "target": "US_EMPIRE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Empire State Manufacturing Index",
+    "target": "US_EMPIRE"
+  },
+  {
+    "provider": "demo",
+    "country": "US",
+    "alias": "Índice manufacturero Nueva York — Estados Unidos",
+    "target": "US_EMPIRE"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "CA_CPI_YOY",
+    "target": "CA_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "CPI y/y",
+    "target": "CA_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "IPC anual — Canadá",
+    "target": "CA_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "CA_GDP_QOQ",
+    "target": "CA_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "GDP q/q",
+    "target": "CA_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "PIB real trimestral — Canadá",
+    "target": "CA_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "MX_CPI_YOY",
+    "target": "MX_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "CPI y/y",
+    "target": "MX_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "IPC anual — México",
+    "target": "MX_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "MX_GDP_QOQ",
+    "target": "MX_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "GDP q/q",
+    "target": "MX_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "PIB real trimestral — México",
+    "target": "MX_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "GB_CPI_YOY",
+    "target": "GB_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "CPI y/y",
+    "target": "GB_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "IPC anual — Reino Unido",
+    "target": "GB_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "GB_GDP_QOQ",
+    "target": "GB_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "GDP q/q",
+    "target": "GB_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "PIB real trimestral — Reino Unido",
+    "target": "GB_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "JP_CPI_YOY",
+    "target": "JP_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "CPI y/y",
+    "target": "JP_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "IPC anual — Japón",
+    "target": "JP_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "JP_GDP_QOQ",
+    "target": "JP_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "GDP q/q",
+    "target": "JP_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "PIB real trimestral — Japón",
+    "target": "JP_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "AU_CPI_YOY",
+    "target": "AU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "CPI y/y",
+    "target": "AU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "IPC anual — Australia",
+    "target": "AU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "AU_GDP_QOQ",
+    "target": "AU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "GDP q/q",
+    "target": "AU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "PIB real trimestral — Australia",
+    "target": "AU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "NZ_CPI_YOY",
+    "target": "NZ_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "CPI y/y",
+    "target": "NZ_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "IPC anual — Nueva Zelanda",
+    "target": "NZ_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "NZ_GDP_QOQ",
+    "target": "NZ_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "GDP q/q",
+    "target": "NZ_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "PIB real trimestral — Nueva Zelanda",
+    "target": "NZ_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "CH_CPI_YOY",
+    "target": "CH_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "CPI y/y",
+    "target": "CH_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "IPC anual — Suiza",
+    "target": "CH_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "CH_GDP_QOQ",
+    "target": "CH_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "GDP q/q",
+    "target": "CH_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "PIB real trimestral — Suiza",
+    "target": "CH_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "BR_CPI_YOY",
+    "target": "BR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "CPI y/y",
+    "target": "BR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "IPC anual — Brasil",
+    "target": "BR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "BR_GDP_QOQ",
+    "target": "BR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "GDP q/q",
+    "target": "BR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "PIB real trimestral — Brasil",
+    "target": "BR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "IN_CPI_YOY",
+    "target": "IN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "CPI y/y",
+    "target": "IN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "IPC anual — India",
+    "target": "IN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "IN_GDP_QOQ",
+    "target": "IN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "GDP q/q",
+    "target": "IN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "PIB real trimestral — India",
+    "target": "IN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "DE_CPI_YOY",
+    "target": "DE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "CPI y/y",
+    "target": "DE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "IPC anual — Alemania",
+    "target": "DE_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "DE_GDP_QOQ",
+    "target": "DE_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "GDP q/q",
+    "target": "DE_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "DE",
+    "alias": "PIB real trimestral — Alemania",
+    "target": "DE_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "FR_CPI_YOY",
+    "target": "FR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "CPI y/y",
+    "target": "FR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "IPC anual — Francia",
+    "target": "FR_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "FR_GDP_QOQ",
+    "target": "FR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "GDP q/q",
+    "target": "FR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "FR",
+    "alias": "PIB real trimestral — Francia",
+    "target": "FR_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "IT_CPI_YOY",
+    "target": "IT_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "CPI y/y",
+    "target": "IT_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "IPC anual — Italia",
+    "target": "IT_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "IT_GDP_QOQ",
+    "target": "IT_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "GDP q/q",
+    "target": "IT_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "IT",
+    "alias": "PIB real trimestral — Italia",
+    "target": "IT_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "ES_CPI_YOY",
+    "target": "ES_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "CPI y/y",
+    "target": "ES_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "IPC anual — España",
+    "target": "ES_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "ES_GDP_QOQ",
+    "target": "ES_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "GDP q/q",
+    "target": "ES_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "ES",
+    "alias": "PIB real trimestral — España",
+    "target": "ES_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "CN_CPI_YOY",
+    "target": "CN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "CPI y/y",
+    "target": "CN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "IPC anual — China",
+    "target": "CN_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "CN_GDP_QOQ",
+    "target": "CN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "GDP q/q",
+    "target": "CN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CN",
+    "alias": "PIB real trimestral — China",
+    "target": "CN_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "EU_CPI_YOY",
+    "target": "EU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "CPI y/y",
+    "target": "EU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "IPC anual — Zona euro",
+    "target": "EU_CPI_YOY"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "EU_GDP_QOQ",
+    "target": "EU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "GDP q/q",
+    "target": "EU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "PIB real trimestral — Zona euro",
+    "target": "EU_GDP_QOQ"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "CA_RATE",
+    "target": "CA_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "Policy Rate",
+    "target": "CA_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "CA",
+    "alias": "Decisión tasa de referencia (serie por definir) — Canadá",
+    "target": "CA_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "MX_RATE",
+    "target": "MX_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "Policy Rate",
+    "target": "MX_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "MX",
+    "alias": "Decisión tasa de referencia (serie por definir) — México",
+    "target": "MX_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "GB_RATE",
+    "target": "GB_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "Policy Rate",
+    "target": "GB_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "GB",
+    "alias": "Decisión tasa de referencia (serie por definir) — Reino Unido",
+    "target": "GB_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "JP_RATE",
+    "target": "JP_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "Policy Rate",
+    "target": "JP_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "JP",
+    "alias": "Decisión tasa de referencia (serie por definir) — Japón",
+    "target": "JP_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "AU_RATE",
+    "target": "AU_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "Policy Rate",
+    "target": "AU_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "AU",
+    "alias": "Decisión tasa de referencia (serie por definir) — Australia",
+    "target": "AU_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "NZ_RATE",
+    "target": "NZ_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "Policy Rate",
+    "target": "NZ_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "NZ",
+    "alias": "Decisión tasa de referencia (serie por definir) — Nueva Zelanda",
+    "target": "NZ_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "CH_RATE",
+    "target": "CH_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "Policy Rate",
+    "target": "CH_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "CH",
+    "alias": "Decisión tasa de referencia (serie por definir) — Suiza",
+    "target": "CH_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "BR_RATE",
+    "target": "BR_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "Policy Rate",
+    "target": "BR_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "BR",
+    "alias": "Decisión tasa de referencia (serie por definir) — Brasil",
+    "target": "BR_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "IN_RATE",
+    "target": "IN_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "Policy Rate",
+    "target": "IN_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "IN",
+    "alias": "Decisión tasa de referencia (serie por definir) — India",
+    "target": "IN_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "EU_RATE",
+    "target": "EU_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "Policy Rate",
+    "target": "EU_RATE"
+  },
+  {
+    "provider": "demo",
+    "country": "EU",
+    "alias": "Decisión tasa de referencia (serie por definir) — Zona euro",
+    "target": "EU_RATE"
+  }
+]

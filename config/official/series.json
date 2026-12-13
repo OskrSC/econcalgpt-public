@@ -1,0 +1,134 @@
+{
+  "nfp": {
+    "provider": "bls",
+    "series": "CES0000000001",
+    "code": "US_NFP",
+    "frequency": "monthly",
+    "transform": "difference_k",
+    "adjustment": "SA",
+    "unit": "count",
+    "quantum": "1",
+    "line": ""
+  },
+  "unemployment": {
+    "provider": "bls",
+    "series": "LNS14000000",
+    "code": "US_UNEMPLOYMENT",
+    "frequency": "monthly",
+    "transform": "level",
+    "adjustment": "SA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": ""
+  },
+  "cpi_mom": {
+    "provider": "bls",
+    "series": "CUSR0000SA0",
+    "code": "US_CPI_MOM",
+    "frequency": "monthly",
+    "transform": "mom",
+    "adjustment": "SA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": ""
+  },
+  "cpi_yoy": {
+    "provider": "bls",
+    "series": "CUUR0000SA0",
+    "code": "US_CPI_YOY",
+    "frequency": "monthly",
+    "transform": "yoy",
+    "adjustment": "NSA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": ""
+  },
+  "core_cpi_mom": {
+    "provider": "bls",
+    "series": "CUSR0000SA0L1E",
+    "code": "US_CORE_CPI_MOM",
+    "frequency": "monthly",
+    "transform": "mom",
+    "adjustment": "SA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": ""
+  },
+  "core_cpi_yoy": {
+    "provider": "bls",
+    "series": "CUUR0000SA0L1E",
+    "code": "US_CORE_CPI_YOY",
+    "frequency": "monthly",
+    "transform": "yoy",
+    "adjustment": "NSA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": ""
+  },
+  "pce_mom": {
+    "provider": "bea",
+    "series": "T20804",
+    "code": "US_PCE_MOM",
+    "frequency": "monthly",
+    "transform": "mom",
+    "adjustment": "SA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": "1"
+  },
+  "core_pce_mom": {
+    "provider": "bea",
+    "series": "T20804",
+    "code": "US_CORE_PCE_MOM",
+    "frequency": "monthly",
+    "transform": "mom",
+    "adjustment": "SA",
+    "unit": "percent",
+    "quantum": "0.1",
+    "line": "25"
+  },
+  "crude": {
+    "provider": "eia",
+    "series": "PET.WCESTUS1.W",
+    "code": "US_CRUDE_STOCK",
+    "frequency": "weekly",
+    "transform": "difference_k",
+    "adjustment": "NSA",
+    "unit": "barrel",
+    "quantum": "1",
+    "line": ""
+  },
+  "fed_upper": {
+    "provider": "fed",
+    "series": "DFEDTARU",
+    "code": "US_FED_UPPER",
+    "frequency": "daily",
+    "transform": "level",
+    "adjustment": "NSA",
+    "unit": "percent",
+    "quantum": "0.01",
+    "line": ""
+  },
+  "fed_lower": {
+    "provider": "fed",
+    "series": "DFEDTARL",
+    "code": "US_FED_LOWER",
+    "frequency": "daily",
+    "transform": "level",
+    "adjustment": "NSA",
+    "unit": "percent",
+    "quantum": "0.01",
+    "line": ""
+  },
+  "fred_nfp": {
+    "provider": "fred",
+    "series": "PAYEMS",
+    "code": "US_NFP",
+    "frequency": "monthly",
+    "transform": "difference_k",
+    "adjustment": "SA",
+    "unit": "count",
+    "quantum": "1",
+    "line": ""
+  }
+}

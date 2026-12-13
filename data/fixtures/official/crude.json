@@ -1,0 +1,19 @@
+{
+  "response": {
+    "total": "2",
+    "data": [
+      {
+        "series": "WCESTUS1",
+        "units": "MBBL",
+        "period": "2026-01-02",
+        "value": "420000"
+      },
+      {
+        "series": "WCESTUS1",
+        "units": "MBBL",
+        "period": "2026-01-09",
+        "value": "417500"
+      }
+    ]
+  }
+}

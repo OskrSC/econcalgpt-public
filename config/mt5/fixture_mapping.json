@@ -1,0 +1,20 @@
+[
+  {
+    "country": "US",
+    "event_code": "fixture-nfp",
+    "target": "US_NFP",
+    "unit": "CALENDAR_UNIT_JOB",
+    "multiplier": "CALENDAR_MULTIPLIER_THOUSANDS",
+    "scale": "K",
+    "approved": true
+  },
+  {
+    "country": "US",
+    "event_code": "fixture-cpi",
+    "target": "US_CPI_MOM",
+    "unit": "CALENDAR_UNIT_PERCENT",
+    "multiplier": "CALENDAR_MULTIPLIER_NONE",
+    "scale": "1",
+    "approved": true
+  }
+]
